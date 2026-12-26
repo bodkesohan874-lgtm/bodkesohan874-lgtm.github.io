@@ -1,0 +1,93 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root {
+  --bg: #0b1120;
+  --surface: #111827;
+  --surface-card: #161f33;
+  --border: rgba(148, 163, 184, 0.18);
+  --text: #f1f5f9;
+  --text-muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+}
+
+html, body {
+  background-color: var(--bg) !important;
+  background-image: radial-gradient(circle at 20% 0%, rgba(56, 189, 248, 0.08), transparent 40%),
+                    radial-gradient(circle at 80% 100%, rgba(30, 58, 138, 0.12), transparent 45%) !important;
+  color: var(--text) !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  line-height: 1.65;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  color: var(--text) !important;
+}
+
+a {
+  color: var(--accent) !important;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse !important;
+  background: var(--surface-card) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  border: 1px solid var(--border) !important;
+  padding: 10px 14px !important;
+  color: var(--text) !important;
+}
+
+th {
+  background: rgba(56, 189, 248, 0.15) !important;
+  color: var(--accent) !important;
+}
+
+/* Forms, Inputs & Buttons */
+input, select, textarea {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 8px !important;
+  padding: 8px 12px !important;
+}
+
+button, input[type="submit"], input[type="reset"], input[type="button"] {
+  background: var(--accent) !important;
+  color: #0b1120 !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 8px 16px !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+}
+
+hr {
+  border-color: var(--border) !important;
+}
+
+/* Clean back button at top-left */
+.back-home-bar {
+  display: inline-block;
+  margin: 14px;
+  padding: 6px 14px;
+  background: var(--surface-card);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent) !important;
+}
