@@ -8,7 +8,7 @@
   --text: #f1f5f9;
   --text-muted: #94a3b8;
   --accent: #38bdf8;
-  --accent-soft: rgba(56, 189, 248, 0.14);
+  --gradient: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #0284c7 100%);
 }
 
 html, body {
@@ -21,8 +21,42 @@ html, body {
   min-height: 100vh;
 }
 
-h1, h2, h3, h4 {
+.container, .content, main, section, article, .box, .wrapper {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+
+.card, .info-card, pre, code, blockquote, .panel, .tile {
+  background: var(--surface-card) !important;
+  color: var(--text-muted) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 12px !important;
+}
+
+header, .header {
+  background: var(--gradient) !important;
+  color: #ffffff !important;
+  border-bottom: 1px solid var(--border) !important;
+}
+
+footer, .footer {
+  background: #070b14 !important;
+  color: var(--text-muted) !important;
+  border-top: 1px solid var(--border) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
   font-family: 'Plus Jakarta Sans', sans-serif !important;
+  color: var(--text) !important;
+  border-left-color: var(--accent) !important;
+}
+
+p, li, span, label, div {
+  color: var(--text-muted);
+}
+
+b, strong {
   color: var(--text) !important;
 }
 
@@ -35,14 +69,11 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Tables */
 table {
   border-collapse: collapse !important;
   background: var(--surface-card) !important;
   color: var(--text) !important;
   border: 1px solid var(--border) !important;
-  border-radius: 10px;
-  overflow: hidden;
 }
 
 th, td {
@@ -56,9 +87,8 @@ th {
   color: var(--accent) !important;
 }
 
-/* Forms, Inputs & Buttons */
 input, select, textarea {
-  background: var(--surface) !important;
+  background: var(--surface-card) !important;
   color: var(--text) !important;
   border: 1px solid var(--border) !important;
   border-radius: 8px !important;
@@ -79,13 +109,12 @@ hr {
   border-color: var(--border) !important;
 }
 
-/* Clean back button at top-left */
 .back-home-bar {
   display: inline-block;
   margin: 14px;
   padding: 6px 14px;
-  background: var(--surface-card);
-  border: 1px solid var(--border);
+  background: var(--surface-card) !important;
+  border: 1px solid var(--border) !important;
   border-radius: 999px;
   font-size: 0.85rem;
   font-weight: 600;
