@@ -1,531 +1,370 @@
 ﻿<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sohan Bodke | Developer & CS Student</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Myself - Sohan Bodke</title>
   <style>
-    :root {
-      --bg: #09090b;
-      --surface: #121216;
-      --surface-hover: #18181f;
-      --text: #fafafa;
-      --muted: #a1a1aa;
-      --gold: #f59e0b;
-      --gold-soft: rgba(245, 158, 11, 0.14);
-      --border: rgba(245, 158, 11, 0.22);
-      --border-subtle: rgba(255, 255, 255, 0.08);
-      --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
-    }
-
-    [data-theme="light"] {
-      --bg: #fcfaf5;
-      --surface: #ffffff;
-      --surface-hover: #faf6eb;
-      --text: #18181b;
-      --muted: #52525b;
-      --gold: #b45309;
-      --gold-soft: rgba(180, 83, 9, 0.1);
-      --border: rgba(180, 83, 9, 0.28);
-      --border-subtle: rgba(24, 24, 27, 0.09);
-      --shadow: 0 10px 28px rgba(24, 24, 27, 0.08);
-    }
-
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
     body {
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
-      color: var(--text);
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #222;
       line-height: 1.6;
-      transition: background 0.25s ease, color 0.25s ease;
-      padding: 0 1.25rem;
+      padding: 20px;
     }
 
     .container {
-      max-width: 960px;
+      max-width: 900px;
       margin: 0 auto;
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
     }
 
-    /* Top Bar */
     header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1.5rem 0;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
-    .brand {
-      font-family: "Cinzel", serif;
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      color: var(--gold);
-      text-decoration: none;
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-
-    .btn-ghost {
-      background: transparent;
-      color: var(--muted);
-      border: 1px solid var(--border-subtle);
-      padding: 0.45rem 0.85rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 500;
-      cursor: pointer;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-
-    .btn-ghost:hover {
-      color: var(--text);
-      border-color: var(--gold);
-    }
-
-    /* Hero */
-    .hero {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
       text-align: center;
-      padding: 4.5rem 0 3.5rem;
+      padding: 36px 20px;
     }
 
-    .status-pill {
+    header h1 {
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #d0e2eb;
+      margin-top: 6px;
+      font-size: 1rem;
+    }
+
+    .content {
+      padding: 28px;
+    }
+
+    section {
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #e6e9ed;
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
+
+    h2 {
+      color: #203a43;
+      margin-bottom: 14px;
+      font-size: 1.35rem;
+      border-left: 4px solid #2c5364;
+      padding-left: 10px;
+    }
+
+    .intro p {
+      text-align: justify;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .profile-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .profile-box img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #2c5364;
+    }
+
+    .profile-details ul {
+      list-style: none;
+    }
+
+    .profile-details li {
+      margin-bottom: 8px;
+    }
+
+    .social-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      list-style: none;
+    }
+
+    .social-grid li a {
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
-      background: var(--gold-soft);
-      color: var(--gold);
-      border: 1px solid var(--border);
-      padding: 0.35rem 0.9rem;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.03em;
-      margin-bottom: 1.25rem;
-    }
-
-    .dot {
-      width: 7px;
-      height: 7px;
-      background: var(--gold);
-      border-radius: 50%;
-    }
-
-    .hero h1 {
-      font-family: "Cinzel", serif;
-      font-size: clamp(2.2rem, 6vw, 3.6rem);
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      line-height: 1.15;
-      margin-bottom: 0.85rem;
-    }
-
-    .hero h1 span {
-      color: var(--gold);
-    }
-
-    .hero p {
-      max-width: 600px;
-      margin: 0 auto 1.75rem;
-      color: var(--muted);
-      font-size: 1.02rem;
-    }
-
-    .gold-divider {
-      width: 64px;
-      height: 2px;
-      background: var(--gold);
-      margin: 0 auto 1.75rem;
-      border-radius: 2px;
-    }
-
-    .hero-cta {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 0.85rem;
-    }
-
-    .btn-primary {
-      background: var(--gold);
-      color: #09090b;
-      padding: 0.7rem 1.45rem;
+      gap: 8px;
+      padding: 8px 14px;
+      background: #eef2f6;
+      color: #1f2937;
+      text-decoration: none;
       border-radius: 8px;
       font-weight: 600;
-      font-size: 0.92rem;
-      text-decoration: none;
-      transition: transform 0.2s ease, opacity 0.2s ease;
+      transition: background 0.2s, transform 0.2s;
     }
 
-    .btn-primary:hover {
+    .social-grid li a:hover {
+      background: #2c5364;
+      color: #fff;
       transform: translateY(-2px);
-      opacity: 0.92;
     }
 
-    .btn-outline {
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 0.7rem 1.45rem;
-      border-radius: 8px;
-      font-weight: 500;
-      font-size: 0.92rem;
-      text-decoration: none;
-      transition: all 0.2s ease;
+    .social-grid img {
+      width: 20px;
+      height: 20px;
+      border-radius: 4px;
+      object-fit: cover;
     }
 
-    .btn-outline:hover {
-      background: var(--gold-soft);
-      border-color: var(--gold);
+    .three-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
     }
 
-    /* Sections */
-    section {
-      padding: 2.5rem 0;
+    .card {
+      background: #f9fafb;
+      padding: 16px;
+      border-radius: 10px;
+      border: 1px solid #e5e7eb;
     }
 
-    .section-title {
-      font-family: "Cinzel", serif;
-      font-size: 1.35rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      color: var(--gold);
-      margin-bottom: 1.25rem;
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
+    .card h3 {
+      color: #2c5364;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
     }
 
-    .section-title::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: var(--border-subtle);
+    .card ul, .card ol {
+      padding-left: 20px;
     }
 
-    /* Featured Project Cards */
+    .card li {
+      margin-bottom: 6px;
+    }
+
     .projects-list {
-      display: flex;
-      flex-direction: column;
-      gap: 1.15rem;
+      padding-left: 22px;
     }
 
-    .project-card {
-      background: var(--surface);
-      border: 1px solid var(--border-subtle);
-      border-left: 3px solid var(--gold);
-      border-radius: 12px;
-      padding: 1.4rem 1.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1.25rem;
+    .projects-list li {
+      margin-bottom: 6px;
+    }
+
+    .projects-list ul {
+      padding-left: 22px;
+      margin-top: 4px;
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: #1d4ed8;
       text-decoration: none;
-      color: inherit;
-      transition: all 0.22s ease;
-      box-shadow: var(--shadow);
     }
 
-    .project-card:hover {
-      background: var(--surface-hover);
-      border-color: var(--gold);
-      transform: translateY(-2px);
-    }
-
-    .project-info h3 {
-      font-size: 1.15rem;
-      font-weight: 700;
-      margin-bottom: 0.35rem;
-      color: var(--text);
-    }
-
-    .project-info p {
-      font-size: 0.92rem;
-      color: var(--muted);
-      margin-bottom: 0.75rem;
-    }
-
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-    }
-
-    .badge {
-      font-size: 0.74rem;
-      font-weight: 600;
-      padding: 0.22rem 0.6rem;
-      border-radius: 999px;
-      background: var(--gold-soft);
-      color: var(--gold);
-      border: 1px solid var(--border);
-    }
-
-    .launch-arrow {
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--gold);
-      white-space: nowrap;
-    }
-
-    /* About & Skills 3-Column Grid */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 1rem;
-    }
-
-    .info-card {
-      background: var(--surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 1.25rem 1.35rem;
-    }
-
-    .info-card h3 {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--gold);
-      margin-bottom: 0.65rem;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-    }
-
-    .info-card ul {
-      list-style: none;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .info-card li {
-      padding: 0.2rem 0;
-    }
-
-    /* Collapsible Assignments */
-    details {
-      background: var(--surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 12px;
-      padding: 1.1rem 1.35rem;
-    }
-
-    summary {
-      cursor: pointer;
-      font-weight: 600;
-      color: var(--text);
-      list-style: none;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    summary::-webkit-details-marker {
-      display: none;
-    }
-
-    summary span {
-      color: var(--gold);
-      font-size: 0.85rem;
-    }
-
-    .assign-grid {
-      margin-top: 1rem;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
-      gap: 0.65rem;
-    }
-
-    .assign-chip {
-      background: var(--bg);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 0.55rem 0.8rem;
-      font-size: 0.86rem;
-      color: var(--muted);
+    a:hover {
+      text-decoration: underline;
     }
 
     footer {
+      background: #203a43;
+      color: #fff;
       text-align: center;
-      padding: 2.5rem 0 3rem;
-      margin-top: 2rem;
-      border-top: 1px solid var(--border-subtle);
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-
-    footer a {
-      color: var(--gold);
-      text-decoration: none;
-    }
-
-    @media (max-width: 640px) {
-      .project-card {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .hero {
-        padding: 3rem 0 2.5rem;
-      }
+      padding: 16px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
     }
   </style>
 </head>
 <body>
+
   <div class="container">
-    <header>
-      <a href="https://sohanbodke.me/" class="brand">SOHAN BODKE</a>
-      <div class="nav-actions">
-        <a href="https://github.com/bodkesohan874-lgtm" target="_blank" class="btn-ghost">GitHub</a>
-        <button id="themeToggle" class="btn-ghost" type="button">Light Mode</button>
-      </div>
+    <header id="main">
+      <h1>Sohan Rajaram Bodke</h1>
+      <p>SY BCS Student &bull; Aspiring Software Developer &bull; Pune</p>
     </header>
 
-    <main>
-      <section class="hero">
-        <div class="status-pill">
-          <span class="dot"></span>
-          Open to QA & Dev Internships
-        </div>
-        <h1>Sohan <span>Bodke</span></h1>
-        <div class="gold-divider"></div>
-        <p>Computer Science Student • Pune, Maharashtra • Building web apps, Flutter tools & Python bots.</p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn-primary">View Live Projects</a>
-          <a href="https://github.com/bodkesohan874-lgtm" target="_blank" class="btn-outline">@bodkesohan874-lgtm</a>
-        </div>
+    <div class="content">
+      <section class="intro">
+        <h2>About Me</h2>
+        <p>
+          My name is <b>Sohan Rajaram Bodke</b>. I live in <u>Gahunje, Pune</u> with my family.
+          I am currently pursuing <b>Second Year Bachelor of Computer Science (SY BCS)</b> at
+          Camp Education Society. I am passionate about technology, programming, and learning new
+          skills. I enjoy exploring computer applications, developing problem-solving abilities,
+          and keeping myself updated with modern technological advancements.
+        </p>
+        <p>
+          I believe in hard work, discipline, and continuous learning. My goal is to become a
+          successful <i>Software Developer</i> and contribute to innovative projects that make a
+          positive impact on society.
+        </p>
       </section>
 
-      <section id="projects">
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="projects-list">
-          <a href="https://sohanbodke.me/swarajya-itihas/" target="_blank" class="project-card">
-            <div class="project-info">
-              <h3>Swarajya Granth</h3>
-              <p>Bilingual (EN & मराठी) Maratha history portal — chapters, forts, heroes, timeline & quiz.</p>
-              <div class="badges">
-                <span class="badge">HTML / CSS / JS</span>
-                <span class="badge">Bilingual</span>
-                <span class="badge">GitHub Pages</span>
-              </div>
-            </div>
-            <div class="launch-arrow">Open Live →</div>
-          </a>
-
-          <a href="https://sohanbodke.me/edutrack-lms/" target="_blank" class="project-card">
-            <div class="project-info">
-              <h3>EduTrack LMS</h3>
-              <p>Live Flutter Web Learning Management System & Developer Console connected to Supabase.</p>
-              <div class="badges">
-                <span class="badge">Flutter Web</span>
-                <span class="badge">Dart</span>
-                <span class="badge">Supabase</span>
-              </div>
-            </div>
-            <div class="launch-arrow">Launch App →</div>
-          </a>
-
-          <a href="https://t.me/DropAlertIN_bot" target="_blank" class="project-card">
-            <div class="project-info">
-              <h3>DropAlert Bot</h3>
-              <p>Automated Python Telegram bot for e-commerce price-drop & stock monitoring.</p>
-              <div class="badges">
-                <span class="badge">Python</span>
-                <span class="badge">Telegram API</span>
-                <span class="badge">Render</span>
-              </div>
-            </div>
-            <div class="launch-arrow">Open Telegram →</div>
-          </a>
-        </div>
-      </section>
-
-      <section id="about">
-        <h2 class="section-title">Profile & Skills</h2>
-        <div class="grid-3">
-          <div class="info-card">
-            <h3>Education</h3>
+      <section>
+        <h2>Personal Information</h2>
+        <div class="profile-box">
+          <img src="images/sohan.jpeg" alt="Sohan Bodke">
+          <div class="profile-details">
             <ul>
-              <li>S.Y.B.Sc. Computer Science</li>
-              <li>Dr. Arvind B. Telang Senior College</li>
-              <li>Savitribai Phule Pune University (SPPU)</li>
-            </ul>
-          </div>
-          <div class="info-card">
-            <h3>Technical Stack</h3>
-            <ul>
-              <li>C Programming • Python</li>
-              <li>Dart • Flutter Web / Mobile</li>
-              <li>SQL / PostgreSQL • Supabase</li>
-              <li>HTML / CSS / JavaScript • Git</li>
-            </ul>
-          </div>
-          <div class="info-card">
-            <h3>Strengths & Focus</h3>
-            <ul>
-              <li>Manual Testing & QA Basics</li>
-              <li>Problem Solving & Fast Learning</li>
-              <li>Clean, Minimalist UI Design</li>
-              <li>Automation & Bot Development</li>
+              <li><b>Name:</b> Sohan Rajaram Bodke</li>
+              <li><b>City:</b> Pune</li>
+              <li><b>Course:</b> SY BCS</li>
+              <li><b>College:</b> Camp Education Society</li>
+              <li><b>Career Goal:</b> Software Developer</li>
+              <li><b>Contact:</b> <a href="mailto:bodkesohan874@gmail.com">Send Mail</a></li>
             </ul>
           </div>
         </div>
       </section>
 
-      <section id="assignments">
-        <h2 class="section-title">College Assignments</h2>
-        <details>
-          <summary>
-            View Web & JavaScript Assignments Archive
-            <span>Toggle ↓</span>
-          </summary>
-          <div class="assign-grid">
-            <div class="assign-chip">Assignment 1 (Myself)</div>
-            <div class="assign-chip">Assignment 2 (Smartphones)</div>
-            <div class="assign-chip">Assignment 3 (Table)</div>
-            <div class="assign-chip">College Home Page Portal</div>
-            <div class="assign-chip">Modi Webpage</div>
-            <div class="assign-chip">Sohan's Coffee Shop</div>
-            <div class="assign-chip">Doraemon Flip</div>
-            <div class="assign-chip">Calculator</div>
-            <div class="assign-chip">JS Assignment 1 (Q1–Q5)</div>
-          </div>
-        </details>
+      <section>
+        <h2>Social Media</h2>
+        <ul class="social-grid">
+          <li>
+            <a href="https://wa.me/9373526774" target="_blank">
+              <img src="images/wp.png" alt="WhatsApp"> WhatsApp
+            </a>
+          </li>
+          <li>
+            <a href="https://www.snapchat.com/add/iamsohanbodke" target="_blank">
+              <img src="images/snap.png" alt="Snapchat"> Snapchat
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/sohan_bodke" target="_blank">
+              <img src="images/insta.jpg" alt="Instagram"> Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://www.x.com/sohan_bodke" target="_blank">
+              <img src="images/x.png" alt="X"> X
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/sohan-bodke-54380a369" target="_blank">
+              <img src="images/linkedin.jpg" alt="LinkedIn"> LinkedIn
+            </a>
+          </li>
+        </ul>
       </section>
-    </main>
+
+      <section>
+        <div class="three-col">
+          <div class="card">
+            <h3>Hobbies</h3>
+            <ul>
+              <li>Coding and Programming</li>
+              <li>Travelling</li>
+              <li>Listening to Music</li>
+              <li>Learning New Technologies</li>
+              <li>Playing Mobile and Computer Games</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>My Strengths</h3>
+            <ol type="1">
+              <li>Quick Learner</li>
+              <li>Positive Attitude</li>
+              <li>Problem Solving Skills</li>
+              <li>Teamwork and Cooperation</li>
+              <li>Self-Motivated</li>
+            </ol>
+          </div>
+
+          <div class="card">
+            <h3>Favourite Subjects</h3>
+            <ol type="i">
+              <li>Python Programming</li>
+              <li>C Programming</li>
+              <li>JavaScript</li>
+              <li>Database Management System</li>
+              <li>Web Development</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <!-- Live Websites & Projects -->
+<div style="margin: 2rem 0; padding: 1.5rem 0; border-top: 1px solid #e2e8f0;">
+  <h2 style="font-size: 1.35rem; font-weight: 700; color: #0f172a; border-left: 4px solid #1e293b; padding-left: 0.75rem; margin-bottom: 1rem;">
+    Live Websites & Projects
+  </h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;">
+    <a href="https://sohanbodke.me/swarajya-itihas/" target="_blank" style="text-decoration:none; color:inherit; border:1px solid #cbd5e1; border-radius:10px; padding:1rem; background:#f8fafc; display:block;">
+      <h3 style="margin:0 0 0.4rem 0; font-size:1.05rem; color:#0f172a;">Swarajya Granth</h3>
+      <p style="margin:0; font-size:0.88rem; color:#475569; line-height:1.4;">Bilingual (EN & मराठी) Maratha history portal — chapters, forts, heroes, timeline & quiz.</p>
+    </a>
+    <a href="https://sohanbodke.me/edutrack-lms/" target="_blank" style="text-decoration:none; color:inherit; border:1px solid #cbd5e1; border-radius:10px; padding:1rem; background:#f8fafc; display:block;">
+      <h3 style="margin:0 0 0.4rem 0; font-size:1.05rem; color:#0f172a;">EduTrack LMS</h3>
+      <p style="margin:0; font-size:0.88rem; color:#475569; line-height:1.4;">Learning Management System repository on GitHub.</p>
+    </a>
+    <a href="https://t.me/DropAlertIN_bot" target="_blank" style="text-decoration:none; color:inherit; border:1px solid #cbd5e1; border-radius:10px; padding:1rem; background:#f8fafc; display:block;">
+      <h3 style="margin:0 0 0.4rem 0; font-size:1.05rem; color:#0f172a;">Price Tracker Bot (DropAlert)</h3>
+      <p style="margin:0; font-size:0.88rem; color:#475569; line-height:1.4;">Automated Python Telegram bot for price-drop & stock monitoring.</p>
+    </a>
+  </div>
+</div>
+<h2>My Websites & Assignments</h2>
+        <ol type="a" class="projects-list">
+          <li><a href="#main">Assignment 1 (Myself)</a></li>
+          <li><a href="assignment2.html">Assignment 2 (Smartphones)</a></li>
+          <li><a href="assignment3.html">Assignment 3 (Table)</a></li>
+          <li>
+            <a href="home.html">College Home Page</a>
+            <ul>
+              <li><a href="clg_table.html">College Table</a></li>
+              <li><a href="about.html">College About</a></li>
+              <li><a href="courses.html">College Courses</a></li>
+              <li><a href="faculties.html">College Faculties</a></li>
+              <li><a href="students.html">College Students</a></li>
+              <li><a href="form.html">College Form</a></li>
+              <li><a href="contact.html">College Contact</a></li>
+            </ul>
+          </li>
+          <li><a href="modi.html">Modi</a></li>
+          <li><a href="menu.html">Sohan's Coffee Shop</a></li>
+          <li><a href="doraemon.html">Doraemon Flip</a></li>
+          <li><a href="calculator.html">Calculator</a></li>
+          <li>
+            <u>JS Assignment 1</u>
+            <ul>
+              <li><a href="q_1.html">JS Question 1 (Addition of Three Numbers)</a></li>
+              <li><a href="q_2.html">JS Question 2 (Average of Five Numbers)</a></li>
+              <li><a href="q_3.html">JS Question 3 (Name And Age)</a></li>
+              <li><a href="q_4.html">JS Question 4 (Area Of Circle)</a></li>
+              <li><a href="q_5.html">JS Question 5 (Data Types - typeof)</a></li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+    </div>
 
     <footer>
-      © 2026 Sohan Rajaram Bodke • <a href="https://sohanbodke.me/">sohanbodke.me</a> • Pune, Maharashtra
+      Thank You For Visiting Us!!!
     </footer>
   </div>
 
-  <script>
-    const root = document.documentElement;
-    const toggle = document.getElementById("themeToggle");
-    const saved = localStorage.getItem("sohan-theme") || "dark";
-    root.setAttribute("data-theme", saved);
-    toggle.textContent = saved === "dark" ? "Light Mode" : "Dark Mode";
-
-    toggle.addEventListener("click", () => {
-      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      root.setAttribute("data-theme", next);
-      localStorage.setItem("sohan-theme", next);
-      toggle.textContent = next === "dark" ? "Light Mode" : "Dark Mode";
-    });
-  </script>
 </body>
 </html>
+
+
+
+
